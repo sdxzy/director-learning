@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>剧本结构深化：短片不是把长片掐短 · 导演入门学习站</title>
+<meta name="description" content="零基础导演入门：视听语言、剧本剧集、导演方法与 AI 影视创作">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../css/styles.css">
+<script>
+(function(){
+  try {
+    var s = localStorage.getItem("director-site-theme");
+    var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var t = (s === "light" || s === "dark") ? s : (dark ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.style.colorScheme = t;
+  } catch (e) {}
+})();
+</script>
+
+</head>
+<body data-page="lapian-049" data-total-pages="85">
+<a class="skip-link" href="#content">跳到正文</a>
+<header class="site-header">
+  <button class="btn-icon menu-toggle" id="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="sidebar"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <a class="brand" href="../index.html">导演入门</a>
+  <a class="header-link is-current" href="../lapian/index.html">每日逐帧</a>
+  <button class="search-trigger" id="search-trigger" type="button" aria-label="搜索全站" aria-keyshortcuts="Control+K Meta+K"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-trigger-label">搜索全站</span><kbd class="search-kbd" id="search-kbd">Ctrl K</kbd></button>
+  <div class="header-actions">
+    <button class="btn-icon" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题">☾</button>
+  </div>
+  <div class="read-progress" aria-hidden="true"><span id="read-progress-fill"></span></div>
+</header>
+<div class="layout">
+
+<aside class="sidebar" id="sidebar">
+  <nav class="sidebar-nav" aria-label="课程目录">
+  <div class="sidebar-section">总览</div>
+  <a href="../index.html" class="stage-link">首页</a>
+  <div class="sidebar-section">学习阶段</div>
+  <details class="nav-group">
+    <summary>阶段一 · 视听语言</summary>
+    <div class="nav-group-links">
+    <a href="../stage1/index.html" class="">阶段概览</a>
+    <a href="../stage1/shot-size.html" class="sub-link">景别与角度</a>
+    <a href="../stage1/camera-movement.html" class="sub-link">运镜</a>
+    <a href="../stage1/composition.html" class="sub-link">构图</a>
+    <a href="../stage1/light-color.html" class="sub-link">光线与色彩</a>
+    <a href="../stage1/axis.html" class="sub-link">轴线与正反打</a>
+    <a href="../stage1/montage.html" class="sub-link">蒙太奇与剪辑</a>
+    <a href="../stage1/sound.html" class="sub-link">声音</a>
+    <a href="../stage1/practice.html" class="sub-link">练习与资源</a>
+    </div>
+  </details>
+  <details class="nav-group">
+    <summary>阶段二 · 剧本与剧集</summary>
+    <div class="nav-group-links">
+    <a href="../stage2/index.html" class="">阶段概览</a>
+    <a href="../stage2/story-structure.html" class="sub-link">故事结构</a>
+    <a href="../stage2/character-conflict.html" class="sub-link">人物与冲突</a>
+    <a href="../stage2/scene-writing.html" class="sub-link">场景写作</a>
+    <a href="../stage2/series-hooks.html" class="sub-link">剧集弧线与钩子</a>
+    <a href="../stage2/shot-list.html" class="sub-link">分镜头脚本</a>
+    <a href="../stage2/practice.html" class="sub-link">练习与资源</a>
+    </div>
+  </details>
+  <details class="nav-group">
+    <summary>阶段三 · 导演方法</summary>
+    <div class="nav-group-links">
+    <a href="../stage3/index.html" class="">阶段概览</a>
+    <a href="../stage3/workflow.html" class="sub-link">导演流程</a>
+    <a href="../stage3/crew-roles.html" class="sub-link">剧组角色与协作</a>
+    <a href="../stage3/blocking.html" class="sub-link">场面调度</a>
+    <a href="../stage3/directing-actors.html" class="sub-link">演员指导</a>
+    <a href="../stage3/storyboard.html" class="sub-link">故事板与机位</a>
+    <a href="../stage3/shooting-plan.html" class="sub-link">拍摄计划</a>
+    <a href="../stage3/practice.html" class="sub-link">练习与资源</a>
+    </div>
+  </details>
+  <details class="nav-group">
+    <summary>阶段四 · AI 影视</summary>
+    <div class="nav-group-links">
+    <a href="../stage4/index.html" class="">阶段概览</a>
+    <a href="../stage4/tools-2026.html" class="sub-link">2026 工具现状</a>
+    <a href="../stage4/prompt-structure.html" class="sub-link">提示词结构</a>
+    <a href="../stage4/character-consistency.html" class="sub-link">角色一致性</a>
+    <a href="../stage4/short-film-workflow.html" class="sub-link">短片流程</a>
+    <a href="../stage4/compliance.html" class="sub-link">合规提醒</a>
+    <a href="../stage4/practice.html" class="sub-link">练习与资源</a>
+    </div>
+  </details>
+  <div class="sidebar-section">每日逐帧</div>
+  <a href="../lapian/index.html" class="stage-link">全部期数</a>
+  <a href="../lapian/049.html" class="">049 剧本结构深化·短片不是掐短</a><a href="../lapian/048.html" class="">048 练习与资源·方法要能带走</a><a href="../lapian/047.html" class="">047 合规提醒·能生成不代表能随便发</a><a href="../lapian/046.html" class="">046 提示词结构·一条提示词就是分镜表</a><a href="../lapian/045.html" class="">045 2026工具现状·先选对工具</a><a href="../lapian/044.html" class="">044 导演流程·前期想清楚再拍</a><a href="../lapian/043.html" class="">043 剧组角色·一人兼一整个剧组</a><a href="../lapian/042.html" class="">042 拍摄计划·先排好这一天</a><a href="../lapian/041.html" class="">041 故事板与机位·先画后拍</a><a href="../lapian/040.html" class="">040 镜头角度深化·高度与视点</a><a href="../lapian/039.html" class="">039 景别深化·这一镜看见什么</a><a href="../lapian/038.html" class="">038 色彩调色深化·颜色定情绪</a><a href="../lapian/037.html" class="">037 运镜深化·为什么要动</a><a href="../lapian/036.html" class="">036 AI 短片全流程·从剧本到成片</a><a href="../lapian/035.html" class="">035 声音设计深化·拟音与氛围</a><a href="../lapian/034.html" class="">034 分镜覆盖·一场对话拍哪些</a><a href="../lapian/033.html" class="">033 表演调度深化·走位与停顿</a><a href="../lapian/032.html" class="">032 AI 角色与场景一致性进阶</a><a href="../lapian/031.html" class="">031 布光深化·光一换戏就变</a><a href="../lapian/030.html" class="">030 预告片剪辑·两分钟钩人</a><a href="../lapian/029.html" class="">029 竖屏构图·短剧分镜</a><a href="../lapian/028.html" class="">028 AI视频镜头衔接·首尾帧</a><a href="../lapian/027.html" class="">027 无技巧转场·不靠特效</a><a href="../lapian/026.html" class="">026 匹配剪辑·怎么接</a><a href="../lapian/025.html" class="">025 剪辑节奏·镜头多长</a><a href="../lapian/024.html" class="">024 构图深化·人放哪</a><a href="../lapian/023.html" class="">023 场面调度·走位怎么变</a><a href="../lapian/022.html" class="">022 场景写作·晚进早出</a><a href="../lapian/021.html" class="">021 人物与冲突·谁想要什么</a><a href="../lapian/020.html" class="">020 AI视频·提示词与一致性</a><a href="../lapian/019.html" class="">019 声音·声画怎么配</a><a href="../lapian/018.html" class="">018 光线与色彩·光从哪里来</a><a href="../lapian/017.html" class="">017 轴线与正反打·对话怎么拍</a><a href="../lapian/016.html" class="">016 分镜·先在纸上拍一遍</a><a href="../lapian/015.html" class="">015 导演表演·怎么说戏</a><a href="../lapian/014.html" class="">014 剧集开场与钩子</a><a href="../lapian/013.html" class="">013 剧本结构·三幕式</a><a href="../lapian/012.html" class="">012 场面调度·人怎么走</a><a href="../lapian/011.html" class="">011 剪辑与蒙太奇</a><a href="../lapian/010.html" class="">010 景别·拍多大</a><a href="../lapian/009.html" class="">009 运镜·镜头怎么动</a><a href="../lapian/008.html" class="">008 镜头角度·俯仰之间</a><a href="../lapian/007.html" class="">007 构图·人放在画面哪里</a><a href="../lapian/006.html" class="">006 奥本海默·三位一体核试验的沉默</a><a href="../lapian/005.html" class="">005 银翼杀手2049·橙色拉斯维加斯</a><a href="../lapian/004.html" class="">004 老无所依·抛硬币</a><a href="../lapian/003.html" class="">003 熊家餐馆·一镜到底</a><a href="../lapian/002.html" class="">002 寄生虫·楼梯</a><a href="../lapian/001.html" class="">001 敖德萨阶梯</a>
+  <div class="sidebar-section">附录</div>
+  <a href="../appendix/glossary.html" class="">镜头术语速查</a>
+  <a href="../appendix/progress.html" class="">30 周进度表</a>
+  <a href="../appendix/resources.html" class="">推荐书单片单</a>
+  </nav>
+  <div class="sidebar-foot" id="sidebar-progress"></div>
+</aside>
+<div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+<div class="doc-shell">
+<div class="doc-column">
+<main class="main" id="content">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a> <span class="sep">/</span> <a href="../lapian/index.html">每日逐帧</a> <span class="sep">/</span> <span>第 049 期</span></nav>
+<p class="lapian-kicker">每日逐帧 · 第 049 期 · 2026-11-30 · 剧本结构深化 · 短片结构 · 微电影剧本 · 故事结构 · 冲突与转折 · AI 短片</p>
+<h1>剧本结构深化：短片不是把长片掐短</h1>
+<h2>今天学什么</h2>
+<p>第 013 期用三幕式和《救猫咪》拆过长片：第一幕打破日常，第二幕把目标越追越难，第三幕做出选择、把高潮兑现。四阶段收尾时，学习站给的核心作业，是把第二阶段写过的剧本，做成 1 到 3 分钟的 AI 短片。时间一紧，15 个节拍就套不进去了，但那几颗钉子还在：这个人想要什么，什么在拦着他，最后他做了什么选择。短片不是把长片按比例缩小，而是更早把日常打破，更干脆把转折给到。今天这几个视频，就是在讲短片和微电影里，结构该怎么搭。</p>
+<h2>推荐视频</h2>
+<article class="shot-row shot-row--plain"><div><h3>① <a href="https://www.bilibili.com/video/BV14b411Y7oB/" target="_blank" rel="noopener noreferrer">《拉片实验室：二十分钟学会撰写微电影剧本——从形式到内容》</a></h3><p class="shot-when">拉片实验室，19:47，B 站播放约 27 万</p><p>没有已核实的章节，建议从头看。第 040 期推荐过同一位作者，讲的是镜头角度；这一条换到剧本，标题就把路线说清楚了：先看微电影剧本的形式，也就是怎么写成能拍的样子，再看内容，也就是这场戏里到底在发生什么。看的时候把这两层分开记。第 013 期已经用长片走过三幕，这一条更贴近几分钟、十几分钟的体量，正好接上后面要做的短片。</p></div></article>
+<article class="shot-row shot-row--plain"><div><h3>② <a href="https://www.bilibili.com/video/BV1ju411s7xE/" target="_blank" rel="noopener noreferrer">《短片剧本结构应该如何搭建？总结短片剧作四种结构模式》</a></h3><p class="shot-when">辐射星球Jeffrey，26:27，B 站播放约 5.7 万</p><p>没有已核实的章节，建议从头看。第 034、041、043、044 期都推荐过他的课，这一条专门讲短片怎么结构。简介里说，很多人有点子，却不知道怎么搭成一个故事；视频会总结短片的四种结构模式，再用案例帮你理解。看的时候对照第 013 期：不必把四种名字背下来，重点问自己，你手头那个点子更适合哪一种搭法，冲突从哪一处起，转折落在哪一处。第 041 期也推荐过他，那是故事板和机位，和这一条不是同一期。</p></div></article>
+<article class="shot-row shot-row--plain"><div><h3>③ <a href="https://www.bilibili.com/video/BV1hY411N7Bn/" target="_blank" rel="noopener noreferrer">《30分钟展示故事形成全过程：保姆级带你从无到有架构故事》</a></h3><p class="shot-when">辐射星球Jeffrey，34:07，B 站播放约 5.1 万</p><p>没有已核实的章节，建议从头看。这条比前两条长一些，不必要求自己一遍记完，重点跟着作者看：一个故事从空白到有骨架，他先想什么、后补什么。看的时候拿出纸，记下他钉下去的那几步，回头写自己的一分钟短片时，按同样的顺序走一遍。它和上一条是同一位作者：上一条讲结构有哪几种，这一条是把故事从无到有搭起来。时间不够，可以先看完前两条，做练习时再打开这一条对着做。</p></div></article>
+<h2>10 分钟小练习</h2>
+<p>还用「你推开家门，发现沙发上还坐着一个人」这场戏。今天不要把它当成一部长片里的一场，就把它写成一部 1 分钟左右的完整短片。</p>
+<p><strong>纸笔版</strong>：用三句话写下这部短片的结构。第一句：男人推门之前，过着怎样的日常，是哪一件具体的事把它打破的。第二句：他进门之后想要什么，什么在拦着他。第三句：他最后做了哪个选择，或看见了哪件让局面翻过来的事。写完检查两处：打破日常的那一下，是不是发生得够早；最后那一下，是不是一个能被看见的动作或物件，而不是一句旁白解释。</p>
+<p><strong>AI 提示词版</strong>：按上面三句话，写成三个镜头的提示词，按顺序生成，不要把三幕写进同一条。生成后并排放好，先只看画面：不听对白，别人能不能看出「日常被打破，他想要却够不着，然后做了选择或发现了什么」。看不出来，就改第二镜，让阻碍更具体，或改第三镜，让选择落在一个动作上。</p>
+<p><strong>手机拍摄版</strong>：如果今天更想动手拍，就把这三句话变成三个镜头：门将开未开的走廊，门口对视的中景，以及他做出选择的那一个动作，比如把钥匙放下、转身离开，或走进去坐下。拍完按这个顺序接起来，看别人能不能只靠画面读出结构。不必追求表演完整，十分钟拍齐这三个镜头就够了。</p>
+<p>示例提示词：</p>
+<ul>
+<li>第一幕：电影镜头，中全景，平视。夜晚的旧楼走廊，一位穿灰色卫衣、戴黑框眼镜的年轻男人掏出钥匙，神情放松，像是刚加完班回家。他推开门，动作在一半时停住。暖黄的屋里灯光从门缝里漏出来。镜头固定。35mm 胶片质感，低饱和。声音：钥匙碰到锁孔，屋里极轻的冰箱声。</li>
+<li>第二幕：电影镜头，中景，平视。同一间小出租屋，男人停在门口，右手还握着门把。画面右侧的旧沙发上，坐着一位穿米色针织衫的短发女人，两人隔着房间对视，谁也没先开口。男人的表情从意外慢慢变成说不清的尴尬，像是想问、又把话咽了回去。暖黄台灯从画面右侧打来，角落偏暗。镜头固定。35mm 胶片质感。声音：冰箱声，门外走廊里有人走过。</li>
+<li>第三幕：电影镜头，近景，平视。男人把钥匙轻轻放在门口的鞋柜上，没有走进去，也没有关门。他看了沙发一眼，转身走回走廊。女人没有叫他。门还开着，暖黄的灯光照在空掉的门口。镜头固定。35mm 胶片质感。声音：他的脚步声远去，屋里只剩下冰箱声。</li>
+</ul>
+<h2>对应课程</h2>
+<p>这一期是第 013 期<a href="../lapian/013.html">《剧本结构》</a>的深化，对应学习站第二阶段的<a href="../stage2/story-structure.html">“故事结构”一章</a>。三幕式和《救猫咪》节拍，可以回看第 013 期。人物想要什么、谁在拦着他，可以回看第 021 期<a href="../lapian/021.html">《人物与冲突》</a>。要把这场戏写成能拍的一格一格，可以回看第 046 期<a href="../lapian/046.html">《提示词结构》</a>和第 016 期<a href="../lapian/016.html">《分镜》</a>。</p>
+<h2>版权说明</h2>
+<p>本期不截图、不剪辑任何影片画面，画面请在上面的视频里看。视频版权归各自作者所有。</p>
+<div class="learn-card" id="learn-card">
+  <label class="learn-check">
+    <input type="checkbox" id="learn-complete">
+    <span>
+      <span class="learn-title">我已学完本页</span>
+      <span class="learn-hint">只保存在这台浏览器里，并计入首页总进度</span>
+    </span>
+  </label>
+</div>
+<nav class="chapter-nav" aria-label="上一页和下一页"><a href="../lapian/048.html" class="prev"><span class="label">← 上一章</span><span class="chapter-title">练习与资源：把学过的，练成带得走的方法</span></a></nav>
+</main>
+<footer class="site-footer">
+  写给 Dong · 零基础导演入门 · 目标：AI 影视创作 · 内容基准日期 2026-10-12 · AI 工具请以官网为准
+</footer>
+</div>
+<aside class="toc-aside" id="toc-aside">
+  <details class="toc-details" id="toc-details">
+    <summary>本页目录</summary>
+    <nav class="toc-nav" aria-label="本页目录">
+      <ol id="toc-list"></ol>
+    </nav>
+  </details>
+</aside>
+</div>
+</div>
+<button class="back-to-top" id="back-to-top" type="button" aria-label="回到顶部">顶部</button>
+<script src="../js/search-index.js"></script>
+<script src="../js/nav.js"></script>
+</body>
+</html>
